@@ -4,6 +4,8 @@
 
 這個離線示範把兩個決定分開處理。**何時讓角色知道線索？何時把線索記進玩家進度？** 兩輪對話就能看出差別。
 
+另有一份 [角色記憶的微調實驗與單卡量測](EVALUATION.md)。其中一版把 24 題中誤稱已儲存的次數從 15 次降到 2 次，卻會在付款尚未確認時宣稱方案已開通。可以直接用 [匿名紀錄](measurements.json) 重算三個版本為何都沒採用。
+
 **English.** This offline example separates what a character may see from what a player has discovered. A watchmaker gets the engraving on turn two. A proposed story update must then cite dialogue from that turn. The tests include a counterexample where a real quote is irrelevant to the story.
 
 ## 執行
@@ -12,6 +14,7 @@
 
 ```sh
 python -X utf8 demo.py
+python -X utf8 evaluation.py
 python -X utf8 -m unittest -v
 ```
 
